@@ -126,11 +126,11 @@
 
 ### Educational
 
-* [Pixel Art Academy](https://github.com/Retronator/Pixel-Art-Academy) ⭐ 228 | 🐛 10 | 🌐 CoffeeScript | 📅 2026-11-26 - An adventure game for learning to draw.
+* [Pixel Art Academy](https://github.com/Retronator/Pixel-Art-Academy) ⭐ 228 | 🐛 10 | 🌐 CoffeeScript | 📅 2026-11-30 - An adventure game for learning to draw.
 
 ### Platform
 
-* [Bash Fighter](https://github.com/Bash-Entertainment/bash-fighter) ⭐ 5 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-28 - Open source (AGPL-3.0) 20-player free-for-all platform fighter that runs in the browser, no download or account required.
+* [Bash Fighter](https://github.com/Bash-Entertainment/bash-fighter) ⭐ 5 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-30 - Open source (AGPL-3.0) 20-player free-for-all platform fighter that runs in the browser, no download or account required.
 * [nano-wirebot](https://js13kgames.com/entries/nano-wirebot) - A simple platformer where you play as a nanobot that needs to fix some wires.
 * [The Wandering Wraith](https://js13kgames.com/entries/the-wandering-wraith) - A lost wraith is wandering through the world seeking for peace. Will you guide him back to his grave so he can finally rest?
 * [ONOFF](https://js13kgames.com/entries/onoff) - Navigate through 25 brain-teasing levels in this fast-paced, hand-crafted platformer. You'll dodge spikes, jump over pits, and toggle between dimensions.
@@ -141,7 +141,7 @@
 
 ### Puzzle
 
-* [Untrusted —or— the Continuing Adventures of Dr. Eval](https://github.com/AlexNisnevich/untrusted) ⭐ 4,678 | 🐛 49 | 🌐 JavaScript | 📅 2025-05-31 - Meta-JavaScript Adventure Game wherein you must edit and re-execute the very JavaScript running the game in your browser to save Dr. Eval from this dark and confusing reality
+* [Untrusted —or— the Continuing Adventures of Dr. Eval](https://github.com/AlexNisnevich/untrusted) ⭐ 4,679 | 🐛 49 | 🌐 JavaScript | 📅 2025-05-31 - Meta-JavaScript Adventure Game wherein you must edit and re-execute the very JavaScript running the game in your browser to save Dr. Eval from this dark and confusing reality
 * [Blitz Tactics](https://github.com/linrock/blitz-tactics) ⭐ 181 | 🐛 38 | 🌐 Ruby | 📅 2026-03-25 - fast-paced chess puzzles
 * [2048](https://github.com/gd4Ark/2048) ⭐ 113 | 🐛 2 | 🌐 JavaScript | 📅 2023-05-11
 * [Block Blast Training Platform](https://github.com/dffge552/block-blast) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2026-02-06 - 8×8 block puzzle with guaranteed solvable piece generation using 4 algorithms and geometric OCR for screenshot recognition.
@@ -205,25 +205,25 @@
 
 #### 2D
 
-* [PixiJS](https://github.com/pixijs/pixi.js) ⭐ 48,946 | 🐛 469 | 🌐 TypeScript | 📅 2026-11-27 - The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
-* [Phaser](https://github.com/photonstorm/phaser) ⭐ 40,807 | 🐛 193 | 🌐 JavaScript | 📅 2026-08-21 - Desktop and Mobile HTML5 game framework. A fast, free and fun open source framework for Canvas and WebGL powered browser games.
-* [GDevelop](https://github.com/4ian/GDevelop) ⭐ 29,438 | 🐛 663 | 🌐 JavaScript | 📅 2026-11-29 - An open-source, cross-platform game engine designed to be used by everyone.
+* [PixiJS](https://github.com/pixijs/pixi.js) ⭐ 48,962 | 🐛 477 | 🌐 TypeScript | 📅 2026-11-30 - The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
+* [Phaser](https://github.com/photonstorm/phaser) ⭐ 40,816 | 🐛 196 | 🌐 JavaScript | 📅 2026-08-21 - Desktop and Mobile HTML5 game framework. A fast, free and fun open source framework for Canvas and WebGL powered browser games.
+* [GDevelop](https://github.com/4ian/GDevelop) ⭐ 29,477 | 🐛 664 | 🌐 JavaScript | 📅 2026-11-30 - An open-source, cross-platform game engine designed to be used by everyone.
 * [Cocos2d-x](https://github.com/cocos2d/cocos2d-x) ⭐ 19,259 | 🐛 1,603 | 🌐 C++ | 📅 2025-05-09 - A multi-platform framework for building 2d games, interactive books, demos and other graphical applications.
-* [melonJS](https://github.com/melonjs/melonjs) ⭐ 6,534 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-29 - A fresh & lightweight HTML5 game engine.
-* [Impact](https://github.com/phoboslab/impact) ⭐ 2,138 | 🐛 31 | 🌐 JavaScript | 📅 2024-11-07 - A JavaScript Game Engine that allows you to develop stunning HTML5 Games for desktop and mobile browsers.
-* [KAPLAY](https://github.com/kaplayjs/kaplay) ⭐ 1,852 | 🐛 78 | 🌐 TypeScript | 📅 2026-11-26 - Fork of legacy [Kaboom](https://github.com/replit/kaboom) ⚠️ Archived, that simplifies and accelerates game development by providing an intuitive API and by focusing on creativity rather than complexity.
+* [melonJS](https://github.com/melonjs/melonjs) ⭐ 6,536 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-29 - A fresh & lightweight HTML5 game engine.
+* [Impact](https://github.com/phoboslab/impact) ⭐ 2,139 | 🐛 31 | 🌐 JavaScript | 📅 2024-11-07 - A JavaScript Game Engine that allows you to develop stunning HTML5 Games for desktop and mobile browsers.
+* [KAPLAY](https://github.com/kaplayjs/kaplay) ⭐ 1,855 | 🐛 78 | 🌐 TypeScript | 📅 2026-11-26 - Fork of legacy [Kaboom](https://github.com/replit/kaboom) ⚠️ Archived, that simplifies and accelerates game development by providing an intuitive API and by focusing on creativity rather than complexity.
 * [BLACKSMITH 2D](https://github.com/MassiveHeights/Black) ⭐ 211 | 🐛 5 | 🌐 JavaScript | 📅 2026-09-08 - Black is a highly optimized 2D framework for web, mobile games, and playable ads.
 * [Craters.js](https://github.com/swashvirus/craters.js) ⭐ 26 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-09 - A Compact Game Engine that helps you build fast, modern HTML5 Games.
 
 #### 3D
 
-* [three.js](https://github.com/mrdoob/three.js) ⭐ 119,704 | 🐛 404 | 🌐 JavaScript | 📅 2026-11-28 - JavaScript 3D library.
-* [Babylonjs](https://github.com/BabylonJS/Babylon.js) ⭐ 26,527 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-27 - A powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
-* [PlayCanvas](https://github.com/playcanvas/engine) ⭐ 17,402 | 🐛 509 | 🌐 JavaScript | 📅 2026-11-29 - Fast and lightweight WebGL game engine.
+* [three.js](https://github.com/mrdoob/three.js) ⭐ 119,843 | 🐛 404 | 🌐 JavaScript | 📅 2026-11-30 - JavaScript 3D library.
+* [Babylonjs](https://github.com/BabylonJS/Babylon.js) ⭐ 26,542 | 🐛 48 | 🌐 TypeScript | 📅 2026-11-30 - A powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
+* [PlayCanvas](https://github.com/playcanvas/engine) ⭐ 17,409 | 🐛 515 | 🌐 JavaScript | 📅 2026-11-30 - Fast and lightweight WebGL game engine.
 
 ### Math
 
-* [big.js](https://github.com/MikeMcl/big.js) ⭐ 5,204 | 🐛 10 | 🌐 JavaScript | 📅 2025-04-22 - A small, fast JavaScript library for arbitrary-precision decimal arithmetic.
+* [big.js](https://github.com/MikeMcl/big.js) ⭐ 5,203 | 🐛 10 | 🌐 JavaScript | 📅 2025-04-22 - A small, fast JavaScript library for arbitrary-precision decimal arithmetic.
 * [CindyJS](https://github.com/CindyJS/CindyJS) ⭐ 722 | 🐛 141 | 🌐 JavaScript | 📅 2026-10-14 - A JavaScript framework for interactive (mathematical) content.
 * [Math for games](https://gist.github.com/xem/99930986c5333125a13b0ea50600391f) - Maths & trigonometry cheat sheet for 2D & 3D games.
 * [Math is Fun](https://www.mathsisfun.com) - Math explained in easy language, plus puzzles, games, worksheets and an illustrated dictionary.
@@ -232,8 +232,8 @@
 
 * [Simplify.js](https://github.com/mourner/simplify-js) ⭐ 2,388 | 🐛 8 | 🌐 JavaScript | 📅 2022-11-14 - A high-performance JavaScript polyline simplification library by Vladimir Agafonkin, extracted from Leaflet.
 * [EasyStar.js](https://github.com/prettymuchbryce/easystarjs) ⭐ 1,934 | 🐛 36 | 🌐 JavaScript | 📅 2024-01-23 - An asynchronous A\* pathfinding API written in Javascript.
-* [ZzFX](https://github.com/KilledByAPixel/ZzFX) ⭐ 816 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-03 - A Tiny JavaScript Sound Effect Engine.
-* [SAT.js](https://github.com/jriecken/sat-js) ⭐ 794 | 🐛 8 | 🌐 JavaScript | 📅 2021-04-05 - A simple JavaScript library for performing 2D collision detection.
+* [ZzFX](https://github.com/KilledByAPixel/ZzFX) ⭐ 817 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-03 - A Tiny JavaScript Sound Effect Engine.
+* [SAT.js](https://github.com/jriecken/sat-js) ⭐ 795 | 🐛 8 | 🌐 JavaScript | 📅 2021-04-05 - A simple JavaScript library for performing 2D collision detection.
 * [Hexi](https://github.com/kittykatattack/hexi) ⭐ 560 | 🐛 47 | 🌐 JavaScript | 📅 2019-03-23 - A fun and easy way to make HTML5 games or any other kind interactive media using pure JavaScript code.
 * [minivents](https://github.com/allouis/minivents) ⭐ 413 | 🐛 1 | 🌐 JavaScript | 📅 2022-03-29 - Tiny eventing for javascript.
 * [Sound.js](https://github.com/kittykatattack/sound.js) ⭐ 317 | 🐛 17 | 🌐 JavaScript | 📅 2024-04-25 - A micro-library to load, play and generate sound effects and music for games and interactive applications.
@@ -246,19 +246,19 @@
 
 ### Graphics
 
-* [p5.js](https://github.com/processing/p5.js) ⭐ 24,451 | 🐛 557 | 🌐 JavaScript | 📅 2026-11-27 - A client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing.
-* [Paper.js](https://github.com/paperjs/paper.js) ⭐ 15,218 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-27 - The Swiss Army Knife of Vector Graphics Scripting.
+* [p5.js](https://github.com/processing/p5.js) ⭐ 24,457 | 🐛 558 | 🌐 JavaScript | 📅 2026-11-27 - A client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing.
+* [Paper.js](https://github.com/paperjs/paper.js) ⭐ 15,221 | 🐛 16 | 🌐 JavaScript | 📅 2026-11-30 - The Swiss Army Knife of Vector Graphics Scripting.
 
 ### Physics
 
-* [Matter.js](https://github.com/liabru/matter-js) ⭐ 18,702 | 🐛 280 | 🌐 JavaScript | 📅 2026-09-30 - A JavaScript 2D rigid body physics engine for the web.
-* [Planck.js](https://github.com/shakiba/planck.js) ⭐ 5,325 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-14 - 2D JavaScript Physics Engine.
+* [Matter.js](https://github.com/liabru/matter-js) ⭐ 18,705 | 🐛 281 | 🌐 JavaScript | 📅 2026-09-30 - A JavaScript 2D rigid body physics engine for the web.
+* [Planck.js](https://github.com/shakiba/planck.js) ⭐ 5,326 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-14 - 2D JavaScript Physics Engine.
 * [p2.js](https://github.com/schteppe/p2.js) ⭐ 2,693 | 🐛 106 | 🌐 JavaScript | 📅 2022-07-09 - 2D rigid body physics engine written in JavaScript.
 * [box2d.ts](https://github.com/flyover/box2d.ts) ⭐ 421 | 🐛 27 | 🌐 TypeScript | 📅 2023-06-29 - A TypeScript port of Box2D.
 
 ### Virtual Reality
 
-* [A-Frame](https://github.com/aframevr/aframe) ⭐ 17,725 | 🐛 349 | 🌐 JavaScript | 📅 2026-07-13 - A web framework for building virtual reality experiences.
+* [A-Frame](https://github.com/aframevr/aframe) ⭐ 17,729 | 🐛 350 | 🌐 JavaScript | 📅 2026-07-13 - A web framework for building virtual reality experiences.
 
 ### Audio Resources
 
@@ -288,8 +288,8 @@
 
 ### Editors
 
-* [Tiled Map Editor](https://github.com/bjorn/tiled) ⭐ 13,101 | 🐛 856 | 🌐 C++ | 📅 2026-11-23 - A flexible level editor.
-* [Piskel](https://github.com/piskelapp/piskel) ⭐ 13,031 | 🐛 108 | 🌐 TypeScript | 📅 2026-11-28 - A free online editor for animated sprites & pixel art.
+* [Tiled Map Editor](https://github.com/bjorn/tiled) ⭐ 13,104 | 🐛 856 | 🌐 C++ | 📅 2026-11-23 - A flexible level editor.
+* [Piskel](https://github.com/piskelapp/piskel) ⭐ 13,034 | 🐛 109 | 🌐 TypeScript | 📅 2026-11-30 - A free online editor for animated sprites & pixel art.
 * [Phaser Editor 2D](https://phasereditor2d.com) - A web-based IDEfor HTML5 game development.
 * [Aseprite](https://www.aseprite.org) - Animated sprite editor & pixel art tool.
 * [Sleditor](https://sleditor.com/) - A web-based editor for creating and testing high-performance graphics and audio scripts in a web browser.
@@ -301,24 +301,24 @@
 
 ### Minification
 
-* [webpack](https://github.com/webpack/webpack) ⭐ 66,019 | 🐛 116 | 🌐 JavaScript | 📅 2026-11-29 - Bundle JavaScript files for usage in a browser, yet it is also capable of transforming, bundling, or packaging just about any resource or asset.
-* [Gulp](https://github.com/gulpjs/gulp) ⭐ 32,911 | 🐛 30 | 🌐 JavaScript | 📅 2026-02-09 - A toolkit to automate & enhance your workflow.
-* [Rollup](https://github.com/rollup/rollup) ⭐ 26,314 | 🐛 600 | 🌐 JavaScript | 📅 2026-11-29 - A module bundler for JavaScript which compiles small pieces of code into something larger and more complex, such as a library or application.
-* [UglifyJS](https://github.com/mishoo/UglifyJS) ⭐ 13,367 | 🐛 48 | 🌐 JavaScript | 📅 2024-11-22 - A JavaScript parser, minifier, compressor and beautifier toolkit.
-* [Grunt](https://github.com/gruntjs/grunt) ⭐ 12,226 | 🐛 159 | 🌐 JavaScript | 📅 2026-08-14 - The JavaScript Task Runner.
-* [Brunch](https://github.com/brunch/brunch) ⭐ 6,753 | 🐛 0 | 🌐 JavaScript | 📅 2026-04-19 - Fast front-end web app build tool with simple declarative config and seamless incremental compilation for rapid development.
+* [webpack](https://github.com/webpack/webpack) ⭐ 66,022 | 🐛 103 | 🌐 JavaScript | 📅 2026-11-30 - Bundle JavaScript files for usage in a browser, yet it is also capable of transforming, bundling, or packaging just about any resource or asset.
+* [Gulp](https://github.com/gulpjs/gulp) ⭐ 32,908 | 🐛 30 | 🌐 JavaScript | 📅 2026-02-09 - A toolkit to automate & enhance your workflow.
+* [Rollup](https://github.com/rollup/rollup) ⭐ 26,317 | 🐛 599 | 🌐 JavaScript | 📅 2026-11-30 - A module bundler for JavaScript which compiles small pieces of code into something larger and more complex, such as a library or application.
+* [UglifyJS](https://github.com/mishoo/UglifyJS) ⭐ 13,367 | 🐛 49 | 🌐 JavaScript | 📅 2024-11-22 - A JavaScript parser, minifier, compressor and beautifier toolkit.
+* [Grunt](https://github.com/gruntjs/grunt) ⭐ 12,225 | 🐛 159 | 🌐 JavaScript | 📅 2026-08-14 - The JavaScript Task Runner.
+* [Brunch](https://github.com/brunch/brunch) ⭐ 6,752 | 🐛 0 | 🌐 JavaScript | 📅 2026-04-19 - Fast front-end web app build tool with simple declarative config and seamless incremental compilation for rapid development.
 
 ### Build
 
-* [Electron](https://github.com/electron/electron) ⭐ 124,190 | 🐛 815 | 🌐 C++ | 📅 2026-11-29 - Build cross-platform desktop apps with JavaScript, HTML, and CSS.
-* [NW.js](https://github.com/nwjs/nw.js) ⭐ 41,138 | 🐛 914 | 🌐 JavaScript | 📅 2026-11-28 - Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies.
-* [Capacitor](https://github.com/ionic-team/capacitor) ⭐ 17,160 | 🐛 154 | 🌐 TypeScript | 📅 2026-11-28 - Build cross-platform Native Progressive Web Apps for iOS, Android, and the web ⚡️
+* [Electron](https://github.com/electron/electron) ⭐ 124,206 | 🐛 820 | 🌐 C++ | 📅 2026-11-29 - Build cross-platform desktop apps with JavaScript, HTML, and CSS.
+* [NW.js](https://github.com/nwjs/nw.js) ⭐ 41,137 | 🐛 914 | 🌐 JavaScript | 📅 2026-11-28 - Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies.
+* [Capacitor](https://github.com/ionic-team/capacitor) ⭐ 17,171 | 🐛 154 | 🌐 TypeScript | 📅 2026-11-28 - Build cross-platform Native Progressive Web Apps for iOS, Android, and the web ⚡️
 * [Cordova](https://github.com/apache/cordova) ⭐ 713 | 🐛 40 | 📅 2026-10-27 - Mobile apps with HTML, CSS & JS. Target multiple platforms with one code base.
 
 ### Compilers
 
-* [Babel](https://github.com/babel/babel) ⭐ 44,073 | 🐛 748 | 🌐 TypeScript | 📅 2026-11-29 - The compiler for writing next generation JavaScript.
-* [Emscripten: An LLVM-to-Web Compiler](https://github.com/emscripten-core/emscripten) ⭐ 27,797 | 🐛 2,560 | 🌐 C++ | 📅 2026-11-29 - Compiles C and C++ to WebAssembly using LLVM and Binaryen. Emscripten output can run on the Web, in Node.js, and in wasm runtimes.
+* [Babel](https://github.com/babel/babel) ⭐ 44,075 | 🐛 744 | 🌐 TypeScript | 📅 2026-11-29 - The compiler for writing next generation JavaScript.
+* [Emscripten: An LLVM-to-Web Compiler](https://github.com/emscripten-core/emscripten) ⭐ 27,798 | 🐛 2,556 | 🌐 C++ | 📅 2026-11-30 - Compiles C and C++ to WebAssembly using LLVM and Binaryen. Emscripten output can run on the Web, in Node.js, and in wasm runtimes.
 
 ### Templates
 
@@ -400,7 +400,7 @@
 
 ### Testing
 
-* [stats.js](https://github.com/mrdoob/stats.js) ⭐ 9,161 | 🐛 23 | 🌐 JavaScript | 📅 2024-10-11 - JavaScript Performance Monitor.
+* [stats.js](https://github.com/mrdoob/stats.js) ⭐ 9,162 | 🐛 23 | 🌐 JavaScript | 📅 2024-10-11 - JavaScript Performance Monitor.
 * [Leshy SpriteSheet Animator](https://www.leshylabs.com/apps/spriteSheetAnimator) - Online Sprite Sheet Animation Utility.
 
 ### Security
@@ -410,11 +410,11 @@
 ### Other Awesome Lists
 
 * [Games on GitHub](https://github.com/leereilly/games) ⚠️ Archived - A list of popular/awesome videos games, add-ons, maps, etc. hosted on GitHub. Any genre. Any platform. Any engine.
-* [Magic Tools](https://github.com/ellisonleao/magictools) ⭐ 17,898 | 🐛 3 | 🌐 Markdown | 📅 2026-11-28 - A list of Game Development resources to make magic happen.
+* [Magic Tools](https://github.com/ellisonleao/magictools) ⭐ 17,906 | 🐛 1 | 🌐 Markdown | 📅 2026-11-30 - A list of Game Development resources to make magic happen.
 * [jsGameWiki](https://github.com/DaRaFF/jsgamewiki) ⭐ 1,222 | 🐛 3 | 📅 2020-06-08 - A collection of good links for gaming with javascript.
 * [awesome-phaser](https://github.com/Raiper34/awesome-phaser) ⭐ 518 | 🐛 8 | 📅 2025-04-14 - A curated list of awesome Phaser libraries, resources and shiny things.
 * [Awesome PlayCanvas](https://github.com/playcanvas/awesome-playcanvas) ⭐ 507 | 🐛 1 | 📅 2026-11-24 - A curated list of awesome PlayCanvas assets, resources, and more.
-* [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) ⭐ 149 | 🐛 22 | 📅 2026-11-25 - Playable games whose code was mostly written by AI coding agents, most of them browser games made with JavaScript and Three.js.
+* [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) ⭐ 149 | 🐛 24 | 📅 2026-11-25 - Playable games whose code was mostly written by AI coding agents, most of them browser games made with JavaScript and Three.js.
 
 ## Contributors ✨
 
@@ -440,7 +440,7 @@ email, or any other method with the owners of this repository before making a ch
 
 Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated** ❤️.
 
-You can learn more about how you can contribute to this project in the [contribution guide](https://github.com/proyecto26/.github/blob/master/CONTRIBUTING.md) ⭐ 0 | 🐛 1 | 📅 2026-11-29.
+You can learn more about how you can contribute to this project in the [contribution guide](https://github.com/proyecto26/.github/blob/master/CONTRIBUTING.md) ⭐ 0 | 🐛 0 | 📅 2026-11-30.
 
 ## Happy coding 💯
 
@@ -452,4 +452,4 @@ Together we do more, together we are more ❤️ <img width="150px" src="https:/
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
